@@ -1,0 +1,7 @@
+database/*.sqlite
+uploads/*
+!uploads/.gitkeep
+__pycache__/
+.DS_Store
+Thumbs.db
+.vscode/
